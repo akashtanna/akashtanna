@@ -80,9 +80,9 @@ python examples/demo.py
 Whether you are looking for custom computational algorithms, structural calculation modules, or bespoke AutoCAD automation scripts for your consultancy:
 
 - 💬 **WhatsApp Direct:** [+91 9016048986](https://wa.me/919016048986?text=Hi%20Akash%2C%20I%20am%20interested%20in%20your%20Coding%20Packages%20and%20Resources)
-- ✉️ **Quotation:** quotation@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) · [Mail App](mailto:quotation@poweredbyakash.in))
-- 🛠️ **Contact & Support:** contact@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) · [Mail App](mailto:contact@poweredbyakash.in))
-- 👨‍💻 **Founder Direct:** ounder@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) · [Mail App](mailto:founder@poweredbyakash.in))
+- ✉️ **Quotation:** [quotation@poweredbyakash.in](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) · [Mail App](mailto:quotation@poweredbyakash.in))
+- 🛠️ **Contact & Support:** [contact@poweredbyakash.in](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) · [Mail App](mailto:contact@poweredbyakash.in))
+- 👨‍💻 **Founder Direct:** [founder@poweredbyakash.in](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) · [Mail App](mailto:founder@poweredbyakash.in))
 - 🌐 **PBA Ecosystem:** Explore our live platforms at [Powered By Akash](https://www.poweredbyakash.in/)
 
 <br>
