@@ -8,7 +8,7 @@
     <a href="https://github.com/akashtanna"><img src="https://img.shields.io/badge/GitHub-akashtanna-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"></a>
         <a href="https://www.poweredbyakash.in/"><img src="https://img.shields.io/badge/Website-poweredbyakash.in-00d4ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website"></a>
     <a href="https://wa.me/919016048986"><img src="https://img.shields.io/badge/WhatsApp-Chat%20Direct-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-    <a href="mailto:founder@poweredbyakash.in"><img src="https://img.shields.io/badge/Email-Contact%20Founder-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in"><img src="https://img.shields.io/badge/Email-Contact%20Founder-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
     <img src="https://img.shields.io/badge/Since-2021-06B6D4?style=for-the-badge" alt="Since 2021">
   </p>
 </div>
@@ -80,9 +80,9 @@ python examples/demo.py
 Whether you are looking for custom computational algorithms, structural calculation modules, or bespoke AutoCAD automation scripts for your consultancy:
 
 - 💬 **WhatsApp Direct:** [+91 9016048986](https://wa.me/919016048986?text=Hi%20Akash%2C%20I%20am%20interested%20in%20your%20Coding%20Packages%20and%20Resources)
-- ✉️ **Quotation:** [quotation@poweredbyakash.in](mailto:quotation@poweredbyakash.in)
-- 🛠️ **Contact & Support:** [contact@poweredbyakash.in](mailto:contact@poweredbyakash.in)
-- 👨‍💻 **Founder Direct:** [founder@poweredbyakash.in](mailto:founder@poweredbyakash.in)
+- ✉️ **Quotation:** quotation@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) · [Mail App](mailto:quotation@poweredbyakash.in))
+- 🛠️ **Contact & Support:** contact@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) · [Mail App](mailto:contact@poweredbyakash.in))
+- 👨‍💻 **Founder Direct:** ounder@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) · [Mail App](mailto:founder@poweredbyakash.in))
 - 🌐 **PBA Ecosystem:** Explore our live platforms at [Powered By Akash](https://www.poweredbyakash.in/)
 
 <br>
